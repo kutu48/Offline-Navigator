@@ -1,0 +1,4 @@
+osmium
+# Must produce tiles the app's engine can read: valhalla-mobile 0.6.6 bundles
+# Valhalla 3.9.2; 3.9.3 is the nearest wheel with the same minor version.
+pyvalhalla==3.9.3
