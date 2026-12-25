@@ -10,6 +10,7 @@
 - `flutter test`: 16/16 lulus. `python -m unittest test_tools` (di `tools/`): 2/2 lulus.
 - `dart analyze lib test`: 0 error, 0 warning, 7 info (deprecation `package:flutter/material.dart`).
 - `flutter build apk --debug`: berhasil; `libvalhalla-wrapper.so` ikut untuk arm64-v8a, armeabi-v7a, x86_64.
+- `flutter build apk --release --split-per-abi`: berhasil (arm64 ~39 MB), dengan aturan R8 untuk Valhalla. Perilaku versi rilis belum diuji.
 - Aplikasi **belum pernah dijalankan** di HP atau emulator.
 
 "Lulus (PC)" = lulus unit test di PC, bukan bukti berfungsi di HP.
